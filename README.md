@@ -1,5 +1,7 @@
 # Turtle Draw — Visão Computacional + ROS 2
 
+[Vídeo de demonstração](https://youtu.be/igh08EO9l_4)
+
 Pipeline de visão computacional **feita do zero** que extrai o contorno da silhueta de uma imagem (`dog.jpg`) e um pacote **ROS 2** que faz a tartaruga do `turtlesim` desenhar esse contorno na tela.
 
 Ponderada de Robótica e Visão Computacional.
